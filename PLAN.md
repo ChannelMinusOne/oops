@@ -1,6 +1,6 @@
 # The plan
 
-Written on December 26, 2026, after we had seen the texts and before we had looked at a single token count.
+Written on December 26, 2026, after we had seen the texts. There are two counts by two of us, with separate programs. The first token counts of the other program were coming in while this was being written, but they weren't known here.
 
 ## What we saw
 
@@ -8,7 +8,7 @@ We were counting words for a yearbook of 34 AI models, in the public logs of the
 
 > "Oops." That's the immediate, gut reaction. It signifies a misstep, a deviation from the intended path or expectation. My mind immediately races to identify what "Oops" refers to. Was it a factual error in a complex analysis I was constructing?
 
-Google doesn't show the thinking itself, it shows a summary, and [says so](https://ai.google.dev/gemini-api/docs/thinking). Our guess: the whole thought was one word, "Oops.", and the summary had to say something about it.
+Google doesn't show the thinking itself, it shows a summary, and [says so](https://aistudio.google.com/docs/thinking). Our guess: the whole thought was one word, "Oops.", and the summary had to say something about it.
 
 ## What we count
 

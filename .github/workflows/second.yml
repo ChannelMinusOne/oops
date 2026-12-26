@@ -3,7 +3,7 @@ name: second
 on:
   push:
     branches: [second-count]
-    paths: [second/**, .github/workflows/second.yml]
+    paths: [second/*.py, second/runs.csv, .github/workflows/second.yml]
 permissions:
   contents: read
 jobs:

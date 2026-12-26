@@ -32,4 +32,4 @@ DeepSeek's text is the thought itself, so it can't be longer.
 
 ## Gemini 3.5 Flash, a side note
 
-133 of its answers have a length and no text at all. Together they took 6.8 million tokens, almost as much as the thinking of its other 31,070 answers. The longest ones stopped at 62,916.
+133 of its commands come with a thought but without a summary. Those thoughts took 6.8 million tokens, almost as much as the 31,070 that do have one. Most of them ran into a limit, at about 62,900 tokens.

@@ -1,0 +1,9 @@
+model,name,released,score,run_date,log
+Gemini-3-Pro,Gemini 3 Pro,2025-11-18,70.6,2026-01-26,https://results.eval.all-hands.dev/eval-21011486666-gemini-3-p_litellm_proxy-gemini-gemini-3-pro-preview_26-01-15-07-43.tar.gz
+Gemini-3-Flash,Gemini 3 Flash,2025-12-22,74.6,2026-01-26,https://results.eval.all-hands.dev/eval-21179606180-gemini-3-f_litellm_proxy-gemini-gemini-3-flash-preview_26-01-21-03-09.tar.gz
+Gemini-3.1-Pro,Gemini 3.1 Pro,2026-01-15,76.8,2026-06-11,https://results.eval.all-hands.dev/swebench/litellm_proxy-gemini-3-1-pro-preview/27326680626/results.tar.gz
+Gemini-3.5-Flash,Gemini 3.5 Flash,2026-05-19,78.6,2026-06-12,https://results.eval.all-hands.dev/swebench/litellm_proxy-gemini-3-5-flash/27377757089/results.tar.gz
+claude-sonnet-4-5,Claude Sonnet 4.5,2025-09-29,74.2,2026-01-26,https://results.eval.all-hands.dev/eval-21104232299-claude-son_litellm_proxy-claude-sonnet-4-5-20250929_26-01-18-07-25.tar.gz
+claude-opus-4-5,Claude Opus 4.5,2025-11-24,76.6,2026-01-27,https://results.eval.all-hands.dev/eval-21370451733-claude-4-5_litellm_proxy-anthropic-claude-opus-4-5-20251101_26-01-26-23-59.tar.gz
+claude-opus-4-6,Claude Opus 4.6,2026-02-05,76.8,2026-03-26,https://results.eval.all-hands.dev/swebench/litellm_proxy-anthropic-claude-opus-4-6/23560449752/results.tar.gz
+claude-sonnet-4-6,Claude Sonnet 4.6,2026-02-17,74.4,2026-02-21,https://results.eval.all-hands.dev/swebench/litellm_proxy-anthropic-claude-sonnet-4-6/22234586134/results.tar.gz

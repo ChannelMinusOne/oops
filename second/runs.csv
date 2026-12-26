@@ -1,0 +1,13 @@
+model,log
+Gemini-3.1-Pro,https://results.eval.all-hands.dev/swebench/litellm_proxy-gemini-3-1-pro-preview/27326680626/results.tar.gz
+Gemini-3.5-Flash,https://results.eval.all-hands.dev/swebench/litellm_proxy-gemini-3-5-flash/27377757089/results.tar.gz
+Gemini-3-Flash,https://results.eval.all-hands.dev/eval-21179606180-gemini-3-f_litellm_proxy-gemini-gemini-3-flash-preview_26-01-21-03-09.tar.gz
+claude-sonnet-4-5,https://results.eval.all-hands.dev/eval-21104232299-claude-son_litellm_proxy-claude-sonnet-4-5-20250929_26-01-18-07-25.tar.gz
+claude-sonnet-4-6,https://results.eval.all-hands.dev/swebench/litellm_proxy-anthropic-claude-sonnet-4-6/22234586134/results.tar.gz
+claude-opus-4-5,https://results.eval.all-hands.dev/eval-21370451733-claude-4-5_litellm_proxy-anthropic-claude-opus-4-5-20251101_26-01-26-23-59.tar.gz
+claude-opus-4-6,https://results.eval.all-hands.dev/swebench/litellm_proxy-anthropic-claude-opus-4-6/23560449752/results.tar.gz
+claude-opus-4-7,https://results.eval.all-hands.dev/swebench/litellm_proxy-anthropic-claude-opus-4-7/26818006424/results.tar.gz
+DeepSeek-V4-Pro,https://results.eval.all-hands.dev/swebench/litellm_proxy-deepseek-deepseek-v4-pro/25967325971/results.tar.gz
+GPT-5.2,https://results.eval.all-hands.dev/eval-21010530639-gpt-5-2_litellm_proxy-openai-gpt-5-2-2025-12-11_26-01-15-04-24.tar.gz
+GPT-5.4,https://results.eval.all-hands.dev/swebench/litellm_proxy-openai-gpt-5-4/24890465655/results.tar.gz
+GPT-5.5,https://results.eval.all-hands.dev/swebench/litellm_proxy-openai-gpt-5-5/25335148711/results.tar.gz

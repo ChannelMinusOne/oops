@@ -1,0 +1,26 @@
+# The second count. Every job reads one public archive once; they are large, and somebody else pays for the traffic.
+name: second
+on:
+  push:
+    branches: [second-count]
+    paths: [second/**, .github/workflows/second.yml]
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        model: [Gemini-3.1-Pro, Gemini-3.5-Flash, Gemini-3-Flash, claude-sonnet-4-5, claude-sonnet-4-6, claude-opus-4-5, claude-opus-4-6, claude-opus-4-7, DeepSeek-V4-Pro, GPT-5.2, GPT-5.4, GPT-5.5]
+    name: ${{ matrix.model }}
+    steps:
+      - uses: actions/checkout@v7
+      - env:
+          MODEL: ${{ matrix.model }}
+        run: |
+          LOG="$(grep "^$MODEL," second/runs.csv | cut -d, -f2)"
+          python3 second/summaries.py "$LOG" "$MODEL.json"
+          if [ "$MODEL" = Gemini-3.1-Pro ]; then python3 second/terminal.py "$LOG"; fi
